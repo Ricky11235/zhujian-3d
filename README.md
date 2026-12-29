@@ -48,6 +48,10 @@
 - 面积按外轮廓中心线计算。家具碰撞按平面矩形估算，装饰细节可能伸出边界。购买家具或施工前请复核现场尺寸。
 - 设计方案保存在当前浏览器。此 GitHub Pages 版本的访客统计仅在本地记录随机编号与最近访问日期，无法汇总全站人数。右下角盾牌按钮可关闭统计，应用尊重浏览器的 DNT 和 GPC 信号。
 
+## 开源许可
+
+筑间 3D 采用 [MIT 许可证](LICENSE)。Copyright (c) 2026 Ricky11235。
+
 ## 第三方组件
 
 3D 渲染使用 [Three.js r160](https://github.com/mrdoob/three.js/tree/r160)。其 MIT 许可与版权声明见 [第三方声明](THIRD_PARTY_NOTICES.md)。
